@@ -1,0 +1,15 @@
+{
+  "name": "email-validator",
+  "version": "1.0.0",
+  "description": "Validate email format, throw on invalid, return true on valid",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node -e \"console.log('build ok')\"",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "license": "MIT"
+}
